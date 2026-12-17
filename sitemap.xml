@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://assuta-ashdod-cardiology.vercel.app/heart-healthy-nutrition-patient-guide</loc>
+    <xhtml:link rel="alternate" hreflang="he" href="https://assuta-ashdod-cardiology.vercel.app/heart-healthy-nutrition-patient-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://assuta-ashdod-cardiology.vercel.app/heart-healthy-nutrition-patient-guide"/>
+    <lastmod>2026-12-17</lastmod></url>
   <url><loc>https://assuta-ashdod-cardiology.vercel.app/about-dr-harari</loc>
     <xhtml:link rel="alternate" hreflang="he" href="https://assuta-ashdod-cardiology.vercel.app/about-dr-harari"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://assuta-ashdod-cardiology.vercel.app/en/about-dr-harari"/>
@@ -1624,4 +1628,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://assuta-ashdod-cardiology.vercel.app/fr/eps-patient-guide"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://assuta-ashdod-cardiology.vercel.app/eps-patient-guide"/>
     <lastmod>2026-11-20</lastmod></url>
+  <url><loc>https://assuta-ashdod-cardiology.vercel.app/accessibility-statement</loc><lastmod>2026-12-17</lastmod><priority>0.3</priority><xhtml:link rel="alternate" hreflang="he" href="https://assuta-ashdod-cardiology.vercel.app/accessibility-statement"/><xhtml:link rel="alternate" hreflang="en" href="https://assuta-ashdod-cardiology.vercel.app/en/accessibility-statement"/><xhtml:link rel="alternate" hreflang="ru" href="https://assuta-ashdod-cardiology.vercel.app/ru/accessibility-statement"/><xhtml:link rel="alternate" hreflang="fr" href="https://assuta-ashdod-cardiology.vercel.app/fr/accessibility-statement"/><xhtml:link rel="alternate" hreflang="x-default" href="https://assuta-ashdod-cardiology.vercel.app/accessibility-statement"/></url>
+  <url><loc>https://assuta-ashdod-cardiology.vercel.app/privacy-policy</loc><lastmod>2026-12-17</lastmod><priority>0.3</priority><xhtml:link rel="alternate" hreflang="he" href="https://assuta-ashdod-cardiology.vercel.app/privacy-policy"/><xhtml:link rel="alternate" hreflang="en" href="https://assuta-ashdod-cardiology.vercel.app/en/privacy-policy"/><xhtml:link rel="alternate" hreflang="ru" href="https://assuta-ashdod-cardiology.vercel.app/ru/privacy-policy"/><xhtml:link rel="alternate" hreflang="fr" href="https://assuta-ashdod-cardiology.vercel.app/fr/privacy-policy"/><xhtml:link rel="alternate" hreflang="x-default" href="https://assuta-ashdod-cardiology.vercel.app/privacy-policy"/></url>
 </urlset>
